@@ -1,0 +1,4 @@
+instaloader>=4.13
+requests
+python-dotenv
+browser_cookie3

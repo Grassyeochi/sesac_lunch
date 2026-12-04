@@ -1,0 +1,6 @@
+firefox &
+pkill firefox
+/home/ubuntu/daon/.venv/bin/instaloader --load-cookies firefox
+ls -l ~/.config/instaloader/
+
+pip install -U instaloader

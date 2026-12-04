@@ -1,0 +1,4 @@
+.env
+.daon
+logs/*
+state/*
