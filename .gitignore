@@ -1,4 +1,6 @@
 .env
 .daon
 logs/*
+!logs/sample.txt
 state/*
+!state/sample.json

@@ -1,0 +1,20 @@
+2026-12-04 11:30:01 [INFO] ===== 실행 시작 (로그 파일: 261204-1.txt) =====
+2026-12-04 11:30:01 [INFO] 세션 로드: 계정=sample, 파일=(기본 경로)
+2026-12-04 11:30:09 [INFO] 로그인 확인: sample
+2026-12-04 11:30:12 [INFO] 프로필 조회: @daon_table_koreanfood (게시물 sample개)
+2026-12-04 11:30:17 [INFO]   후보 sample1 | 2026-12-04T01:44:25 UTC | GraphSidecar | pinned=False
+2026-12-04 11:30:17 [INFO]   후보 sample2 | 2026-12-03T02:03:09 UTC | GraphSidecar | pinned=False
+2026-12-04 11:30:17 [INFO]   후보 sample3 | 2026-12-02T02:03:37 UTC | GraphSidecar | pinned=False
+2026-12-04 11:30:17 [INFO]   후보 sample4 | 2026-12-01T02:01:40 UTC | GraphSidecar | pinned=False
+2026-12-04 11:30:17 [INFO]   후보 sample5 | 2026-11-30T01:51:40 UTC | GraphSidecar | pinned=False
+2026-12-04 11:30:17 [INFO] 최신 게시물 선택: sample1
+2026-12-04 11:30:17 [INFO] 저장된 마지막 게시물: sample_past (발송 timestamp)
+2026-12-04 11:30:17 [INFO] 게시 시각 검사: 게시 timestamp / 기준 timestamp 이후
+2026-12-04 11:30:17 [INFO] 새 게시물: sample1
+2026-12-04 11:30:17 [INFO] 캐러셀 게시물 → 첫 항목 사용 (video=True)
+2026-12-04 11:30:17 [INFO] 이미지 다운로드 시작
+2026-12-04 11:30:17 [INFO] 이미지 다운로드 완료: 160527 bytes (image/jpeg)
+2026-12-04 11:30:17 [INFO] Discord 발송 시작: sample1.jpg (문구: 2026-12-04 의 점심)
+2026-12-04 11:30:19 [INFO] Discord 발송 완료: HTTP 200, message_id=sample_id
+2026-12-04 11:30:19 [INFO] 상태 저장 완료: sample_log
+2026-12-04 11:30:19 [INFO] ===== 성공 종료: sent =====
